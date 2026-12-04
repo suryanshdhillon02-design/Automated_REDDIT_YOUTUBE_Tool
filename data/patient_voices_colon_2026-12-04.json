@@ -1,0 +1,1390 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-04T02:43:46.610Z",
+    "cancerType": "colon",
+    "sources": [
+      {
+        "name": "YouTube",
+        "videosAnalyzed": 21,
+        "commentsAnalyzed": 870,
+        "quotesExtracted": 80
+      },
+      {
+        "name": "Reddit",
+        "postsAnalyzed": 48,
+        "quotesExtracted": 36
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "text": "I’ve been doing chemo for a year now, it’s not easy but I’m making it work with Jesus by my side.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 525
+    },
+    {
+      "text": "In 2007 I was diagnosed with stage 4 colorectal cancer metastasis to my liver stage 4.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 394
+    },
+    {
+      "text": "Five chemo/Keytruda treatments (with no serious side effects, no hair loss) shrunk my tumor dramatically.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "keytruda"
+      ],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 295
+    },
+    {
+      "text": "my Chemo Oncologist told me I had the best attitude of any of her patients.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 262
+    },
+    {
+      "text": "I took a year of intense chemo, it exhausted me, made me sick, but by God’s Grace, I survived and doing fine!",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 169
+    },
+    {
+      "text": "My friend was diagnosed with stage 4 colon cancer 16 years ago - with several spots in his liver as well.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 155
+    },
+    {
+      "text": "I pray for each and every one of you starting, during, and after your chemo treatments.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 144
+    },
+    {
+      "text": "Went to the ER, found out I had terminal stage 4 colon cancer that has spread to my liver and rectum .",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 131
+    },
+    {
+      "text": "Once I am running clear I stop drinking the prep and switch to water, otherwise I will still have diarrhea in the car on the way to the procedure.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Mark Cooper, MD",
+      "videoTitle": "Can&#39;t Handle Colonoscopy Prep? WATCH THIS for Advice/Tips",
+      "url": "https://www.youtube.com/watch?v=uJX44uYqMws",
+      "score": 107
+    },
+    {
+      "text": "My son had a friend that was 19 and diagnosed with stage 4 colon cancer with mets to his liver.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 104
+    },
+    {
+      "text": "My husband of 34yrs is a 9yr survivor of Stage 4 CC w Mets to the liver.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 103
+    },
+    {
+      "text": "Here after 5 days of my first chemo and I am feeling better than before I hope everyone stay safe and healthy",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 83
+    },
+    {
+      "text": "I’ve had nausea once or twice and my knees hurt my first week.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Marina Blackford",
+      "videoTitle": "Managing Chemo Fatigue Effectively With THESE Tips",
+      "url": "https://www.youtube.com/watch?v=TOPCojE4W64",
+      "score": 80
+    },
+    {
+      "text": "I completed chemo and immunotherapy 2021 for small cell stage 4 lung cancer which for the past year is \"undetectible\".",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 72
+    },
+    {
+      "text": "I was given an anti nausea med I.V during the chemo and immunotherapy.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 72
+    },
+    {
+      "text": "Since I developed side effects from the immunotherapy it was stopped shortly after chemo ended.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 72
+    },
+    {
+      "text": "The conditions I developed include hypothyroidism, hypertension, hair loss, extremely dry skin, brittle nails, skin discolorations (reddish sunburn like chest and cheeks) extreme itching.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 72
+    },
+    {
+      "text": "While my ct scans have been favorable I am cognizant of the reality and possibility of recurrence.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 72
+    },
+    {
+      "text": "I dealt with extreme fatigue for 2 years starting in 2006 and was being sent to every specialist imaginable.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Extreme Fatigue to Cancer! - Jason | Waldenström | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=XPHEZ5CusFA",
+      "score": 70
+    },
+    {
+      "text": "My only symptom was extreme fatigue too- low HGB and very low iron!!!!",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Extreme Fatigue to Cancer! - Jason | Waldenström | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=XPHEZ5CusFA",
+      "score": 67
+    },
+    {
+      "text": "After 3 weeks of anticipation for my first chemo, it went well so far, no nausea or fatigue.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 64
+    },
+    {
+      "text": "I am currently doing chemo treatment fir a stage 3 cancer.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 59
+    },
+    {
+      "text": "I started chemo today and I woke up at 4:30 in a panic.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Marina Blackford",
+      "videoTitle": "Managing Chemo Fatigue Effectively With THESE Tips",
+      "url": "https://www.youtube.com/watch?v=TOPCojE4W64",
+      "score": 58
+    },
+    {
+      "text": "I had stage 3 colon cancer, chemo/chemo pills, and radiation after that surgery.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 47
+    },
+    {
+      "text": "My husband is having chemo he has terminal lung cancer Your such a beautiful woman let’s all encourage eachother who are fighting cancer … ❤❤❤❤❤❤❤❤❤❤❤❤❤ 😢",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Marina Blackford",
+      "videoTitle": "Managing Chemo Fatigue Effectively With THESE Tips",
+      "url": "https://www.youtube.com/watch?v=TOPCojE4W64",
+      "score": 46
+    },
+    {
+      "text": "I got the nerve damage from the cancer and yes I got more of it from treatment.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 40
+    },
+    {
+      "text": "I'm postchemo 17 years, due to GI issues I still vomit very easily.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 44
+    },
+    {
+      "text": "Even with my history, my health insurance will only pay for a colonoscopy every 5 years...it should be every 3 years.......",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 43
+    },
+    {
+      "text": "My dad went to the drs for 4 months with fatigue, feeling \"like a bowling ball was rolling from side to side\" whenever he laid down.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Extreme Fatigue to Cancer! - Jason | Waldenström | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=XPHEZ5CusFA",
+      "score": 42
+    },
+    {
+      "text": "I know Christopher Reeve's sotry He broke his spine, ended up in the hospital, and then the pressure sores resulted.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Cleveland Clinic",
+      "videoTitle": "At Home Care for Your Pressure Injuries",
+      "url": "https://www.youtube.com/watch?v=CxPwfbbAgCI",
+      "score": 41
+    },
+    {
+      "text": "It’s the growing fatigue and each time I get a simple cold or even a cut, takes so long to recover.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 40
+    },
+    {
+      "text": "I get sweats from the lump node involvement, menopause (got diagnosed right when diagnosed lol) and chemo sweat.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 40
+    },
+    {
+      "text": "She was having some heart issues and I believe it superseded her cancer which had spread to her liver.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 36
+    },
+    {
+      "text": "I'm on folfoxiri, your two plus ironotecan to combat my stage 4 multiple masses in my liver in hopes to reduce them for surgery.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 32
+    },
+    {
+      "text": "On zofran for nausea, ginger drops, and I hope to stay active.",
+      "theme": "physical",
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 32
+    },
+    {
+      "text": "The reaction to cold was difficult but I keep some padded gloves next to the fridge and ask for help going to the supermarket as I cannot put my hand in chiller cabinets or freezers.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 27
+    },
+    {
+      "text": "during my first treatment they told me to take the tablet for nausea even if I am not sick taking it according to them is to prevent me from becoming sick so I just followed while at the hospital.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 31
+    },
+    {
+      "text": "but it is not severe maybe I have only taken that tablet for nausea I think 4 times since my first treatment.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 31
+    },
+    {
+      "text": "I also cut my hair shorter already anticipating hair loss because of chemo and the nurse said usually it will start on the second week I do not know if second week after the first treatment or on the second treatment so I will know before the end of June if I will lose my hair.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 31
+    },
+    {
+      "text": "I'm free from cancer year and half but my tingling in my hands and feet is still there.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 23
+    },
+    {
+      "text": "When I was 46 a routine blood test from a standard physical showed some abnormalities so my doctor scheduled a colonoscopy and it indicated that I had stage 2 colon cancer.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 26
+    },
+    {
+      "text": "Following CT scans that showed no spread, I had surgery and 6 months of 5-FU and then I was considered cured.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "5-fu"
+      ],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 26
+    },
+    {
+      "text": "I would have taken the chemo to make sure the micro metastasis are taken care of.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My Fatigue Was Actually Colon Cancer! - Maddee | Colon Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=uDtJn685ZRE",
+      "score": 25
+    },
+    {
+      "text": "My oncologist told me that there was a 60 - 80% chance of cancer re-occurring, but if I had chemo and radiation, the chances drop to 40 - 60%.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 24
+    },
+    {
+      "text": "Suprep was the best but my insurance won't cover it anymore.",
+      "theme": "logistical",
+      "dimension": "logistical_friction",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Mark Cooper, MD",
+      "videoTitle": "Can&#39;t Handle Colonoscopy Prep? WATCH THIS for Advice/Tips",
+      "url": "https://www.youtube.com/watch?v=uJX44uYqMws",
+      "score": 17
+    },
+    {
+      "text": "I did everything this video said(with out knowing because I never saw it until now) and my symptoms from chemo was the same as my friends but more tolerable.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Marina Blackford",
+      "videoTitle": "Managing Chemo Fatigue Effectively With THESE Tips",
+      "url": "https://www.youtube.com/watch?v=TOPCojE4W64",
+      "score": 22
+    },
+    {
+      "text": "Hi, everyone .Just wanted to share my experience with side effects from chemo.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 21
+    },
+    {
+      "text": "The primary side effect for me that I haven’t seen mentioned by Jelena in this video is severe diarrhea accompanies by a loss of appetite.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 21
+    },
+    {
+      "text": "I’m also having stomach cramps, some abdominal pain, frequent gases and heartburn.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 21
+    },
+    {
+      "text": "I’ve already had changes in taste, fatigue, weight loss, and severe constipation!",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 21
+    },
+    {
+      "text": "Chemo didn’t work but I think that’s what what essentially killed her.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 20
+    },
+    {
+      "text": "She’s dealt with quite a bit of nausea and pain but we have it mostly under control.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 19
+    },
+    {
+      "text": "Also like Ive said earlier, I simply cannot afford it, even if I could I would not take chemo due to my life philosophy.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 19
+    },
+    {
+      "text": "I was diagnosed with stage IV colorectal cancer in April of 2023.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 18
+    },
+    {
+      "text": "My other doctor didn't seem to think my enlarged liver, bloodwork and symptoms were alarming.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My Fatigue Was Actually Colon Cancer! - Maddee | Colon Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=uDtJn685ZRE",
+      "score": 17
+    },
+    {
+      "text": "My family was very surprised, there were no known antecedents of colon cancer and my doctor told me, I was relatively « young » for developing such a big tumor.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 17
+    },
+    {
+      "text": "My mother did pass away from metastatic colon cancer, which first progressed to her lungs and then liver.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 17
+    },
+    {
+      "text": "My husband got diagnosed with rectal cancer stage 3 a few days ago 😢💔 Tuesday we are scheduled to meet the chemo & radiation doctors .",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "What is FOLFOX Chemotherapy?",
+      "url": "https://www.youtube.com/watch?v=8nfuK5nnK14",
+      "score": 14
+    },
+    {
+      "text": "It knocked my WBC but soldiered on ,I had nausea but managable.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 14
+    },
+    {
+      "text": "If I ever have to get another colonoscopy, I'll definitely take Sutabs even if I have to pay out of pocket (insurance may not cover the cost as they're expensive)",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Mark Cooper, MD",
+      "videoTitle": "Can&#39;t Handle Colonoscopy Prep? WATCH THIS for Advice/Tips",
+      "url": "https://www.youtube.com/watch?v=uJX44uYqMws",
+      "score": 8
+    },
+    {
+      "text": "I had my first appointment with a Hematologist a few days ago.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Extreme Fatigue to Cancer! - Jason | Waldenström | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=XPHEZ5CusFA",
+      "score": 13
+    },
+    {
+      "text": "I’m on folfox chemo right now and something that was killing me was the smell when they flush the Chest port with Xylene.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfox"
+      ],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 12
+    },
+    {
+      "text": "One pf the nurse told me to eat mints while they flush the port .",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 12
+    },
+    {
+      "text": "Anything cold taste like extremely sour lemons and that killed my appetite.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 12
+    },
+    {
+      "text": "When I was in the hospital 20 years ago had Open Heart surgery when I was in the recovery room, a nurse came to my bedside upon waking up , she said with a light voice tone, be sure to eat your vegatables, Food is Medicine..",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 12
+    },
+    {
+      "text": "that is right during chemotherapy in the hospital I sow people they are drinking soda , chips a lot of process food providing by hospital I don’t get it,",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 12
+    },
+    {
+      "text": "I get my port Friday im stage 4 pancreatic cancer unfortunately it has spred to my liver so this is my only chance to live a little longer you definitely eased my mind thank you",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 11
+    },
+    {
+      "text": "My Uncle died of bowel cancer, so it's a comfort to know that I can get tested easily and quickly at no cost to me.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Hospice Nurse Julie",
+      "videoTitle": "Metastatic Colon Cancer Hospice Care",
+      "url": "https://www.youtube.com/watch?v=BQY8-AXT_i4",
+      "score": 11
+    },
+    {
+      "text": "My dad went through his first FOLFOX treatment and is now experiencing the side effects.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfox"
+      ],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 10
+    },
+    {
+      "text": "Chemo has almost killed my husband he's been SO sick he's lost 2 stone and been hospitalised on each occasion it really depends what chemo yr getting they are all different",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 10
+    },
+    {
+      "text": "I had some nausea but I was able to tolerate smoothies with organic spinach, blue berries,protein power,almond milk/water etc.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "How I Found Out I had STAGE 4 Colon Cancer - Kyle | Colorectal Cancer | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=MJbCfE5qo1U",
+      "score": 10
+    },
+    {
+      "text": "My best friend was diagnosed with colon cancer spread to the liver at 40 in mid November.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 10
+    },
+    {
+      "text": "I didn't know that it takes weeks for Keytruda to work.",
+      "theme": "worklife",
+      "dimension": "myths_mistakes",
+      "drugs": [
+        "keytruda"
+      ],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "My STAGE 4 Colon Cancer was Revealed by a Routine Blood Test! (NO SYMPTOMS!)",
+      "url": "https://www.youtube.com/watch?v=AQPlYLGRvUQ",
+      "score": 10
+    },
+    {
+      "text": "This 4th one was the worst of it as far as the fatigue is concerned so I'm trying to be positive and focus on the fact that it hasn't really been bad until this one.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Marina Blackford",
+      "videoTitle": "Managing Chemo Fatigue Effectively With THESE Tips",
+      "url": "https://www.youtube.com/watch?v=TOPCojE4W64",
+      "score": 10
+    },
+    {
+      "text": "I finished chemo about one year ago and still have significant numbness in my feet.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 4
+    },
+    {
+      "text": "I’ve had some short term memory issues develop as well as some difficulty coming up with words when I speak.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Survivor Jelena",
+      "videoTitle": "FOLFOX Side Effects and Tips to Deal With Them",
+      "url": "https://www.youtube.com/watch?v=pNLak9XkYtA",
+      "score": 4
+    },
+    {
+      "text": "Ma'am I am brain stroke patient, had stage 3 bed sores,",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Cleveland Clinic",
+      "videoTitle": "At Home Care for Your Pressure Injuries",
+      "url": "https://www.youtube.com/watch?v=CxPwfbbAgCI",
+      "score": 9
+    },
+    {
+      "text": "My right foot is numb, so far I fell 3 times, breaking 3 toes.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 4
+    },
+    {
+      "text": "I just had another CT scan the cancer is now in my lungs and liver so now I'm at l level 4!",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 9
+    },
+    {
+      "text": "Ever since Chemotherapy & Radiation treatments I am totally exhausted.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "12 Things NO ONE Tells You About CHEMO (DON’T MISS THIS)",
+      "url": "https://www.youtube.com/watch?v=mDTNX7ffwi4",
+      "score": 9
+    },
+    {
+      "text": "My wife was just diagnosed with colon cancer after samples from a sigmoid tumor came back positive.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Wife diagnosed. I’m lost.",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9vs5c/wife_diagnosed_im_lost/",
+      "score": 35,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My cancer is stage 4, but over the summer I managed to become a candidate for surgery!",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "I'm so frustrated.",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9bsit/im_so_frustrated/",
+      "score": 26,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I spend 6 hours at the hospital on chemo days, I can't go to see her too.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "I'm so frustrated.",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9bsit/im_so_frustrated/",
+      "score": 26,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I went back today, and when she found out I was on chemo she basically refused to help me and said to go to the hospital.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "I'm so frustrated.",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9bsit/im_so_frustrated/",
+      "score": 26,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I just want someone to hold my hand and help me but everywhere I turn they tell me to talk to someone else.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "I'm so frustrated.",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9bsit/im_so_frustrated/",
+      "score": 26,
+      "author": "[deleted]"
+    },
+    {
+      "text": "No colostomy, everything is functioning, but it soothed my iritated and painful stomach and colon.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Peanut butter",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9gy3o/peanut_butter/",
+      "score": 18,
+      "author": "[deleted]"
+    },
+    {
+      "text": "The tests and imaging I had after show an 11cm low rectal tumor involving the sphincter with 15+ lesions to my liver and lungs concerning for lymphangitic carcinomatosis (on chest ct, not biopsy proven) with distant lymph nodes.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage 4 with concern for lymphangitic carcinomatosis",
+      "url": "https://reddit.com/r/coloncancer/comments/1yb96bo/stage_4_with_concern_for_lymphangitic/",
+      "score": 17,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’m still waiting for my biomarkers to come back but for now, plan is to start FOLFIRINOX with Avastin this week.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfirinox",
+        "avastin"
+      ],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage 4 with concern for lymphangitic carcinomatosis",
+      "url": "https://reddit.com/r/coloncancer/comments/1yb96bo/stage_4_with_concern_for_lymphangitic/",
+      "score": 17,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My oncologist says I have a lot of disease that we pretty much need to see how I respond to chemo.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage 4 with concern for lymphangitic carcinomatosis",
+      "url": "https://reddit.com/r/coloncancer/comments/1yb96bo/stage_4_with_concern_for_lymphangitic/",
+      "score": 17,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Signatera went from 0.24 to 1.42 in about 10 months, my oncologist says it’s really slow growing, which he is really surprised to see since it’s a reoccurrence he said usually they are more aggressive when it comes back but had my first PET scan today because now I have a lump in my left side, right in the scar from where they did my surgery.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Reoccurrence of colon cancer",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9oa7q/reoccurrence_of_colon_cancer/",
+      "score": 14,
+      "author": "[deleted]"
+    },
+    {
+      "text": "That lump lit up on the scan and also have a small possible metastasis in my right pelvic area.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Reoccurrence of colon cancer",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9oa7q/reoccurrence_of_colon_cancer/",
+      "score": 14,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I've always trusted evidence over word of mouth, so I chose a specialist colorectal center: the Sixth Affiliated Hospital of Sun Yat-sen University in Guangzhou.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "One question that changed my whole treatment: \"Was my tumor tested for MMR/MSI?\"",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybuwg7/one_question_that_changed_my_whole_treatment_was/",
+      "score": 10,
+      "author": "[deleted]"
+    },
+    {
+      "text": "When treatment ended, my doctor told me the tumors were gone and I did not need surgery.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "One question that changed my whole treatment: \"Was my tumor tested for MMR/MSI?\"",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybuwg7/one_question_that_changed_my_whole_treatment_was/",
+      "score": 10,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’ve been on chemo for 1yr and I stage 4 with liver mets.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "2nd opinion",
+      "url": "https://reddit.com/r/coloncancer/comments/1y8xyk6/2nd_opinion/",
+      "score": 10,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Just venting I have a PET today and dr appointment next week to figure out what to do next.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "10x increase in signatera",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybxq18/10x_increase_in_signatera/",
+      "score": 9,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My mother (46) is diagnosed with stage IV sigmoid colon cancer with liver and lung metastases.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage IV Sigmoid Colon Cancer (KRAS G12D) – Progression After 11 Cycles of Chemotherapy. Seeking Advice and Hope",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya47pu/stage_iv_sigmoid_colon_cancer_kras_g12d/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I've been on a full liquid diet since late October under doctor supervision, thinking I could be developing a new bowel blockage.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Palliative Gastronomy Drainage Tube",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya0v0u/palliative_gastronomy_drainage_tube/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I was supposed to begin chemo again on December 9th, but I'm now too weak to do so.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Palliative Gastronomy Drainage Tube",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya0v0u/palliative_gastronomy_drainage_tube/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "After consulting with my surgeon, if I want to fight, and I still do, then my best bet is this drainage tube and a PICC line so I can get the nutrition needed for the chemo and then the hope is that the mass will respond well enough that surgery is an option.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Palliative Gastronomy Drainage Tube",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya0v0u/palliative_gastronomy_drainage_tube/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "There is some question if I qualify for a hospital to hospital transfer or if I would need to make arrangements to get myself to an appointment for the procedure.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Palliative Gastronomy Drainage Tube",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya0v0u/palliative_gastronomy_drainage_tube/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I wrote here just a month ago when we got the results from the staging CT scan for my mother-in-law's colon cancer.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "My mother-in-law is in liver failure",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybp99v/my_motherinlaw_is_in_liver_failure/",
+      "score": 7,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Not that important in the grand scheme of things, but after 10 weeks post surgery of steady improvement in my bowel movements I was still experiencing a lot of anxiety over needing to be near a toilet - and mostly with good reason.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Bowel comfort 10 weeks in!",
+      "url": "https://reddit.com/r/coloncancer/comments/1yc1brc/bowel_comfort_10_weeks_in/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Two weeks after I had an ectopic pregnancy and surgery last month, I (33F) was diagnosed with rectal cancer on Oct.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "What are the things that kept you feeling most confident during all of the physical changes from treatment?",
+      "url": "https://reddit.com/r/coloncancer/comments/1yaayji/what_are_the_things_that_kept_you_feeling_most/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "11th for 12 weeks and it’s possible my care team will introduce radiation at the three-month mark depending how I do with FOLFOX.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfox"
+      ],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "What are the things that kept you feeling most confident during all of the physical changes from treatment?",
+      "url": "https://reddit.com/r/coloncancer/comments/1yaayji/what_are_the_things_that_kept_you_feeling_most/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Regarding my hair specifically, I have always felt that it has been part of my identity, and I’m terrified of the identity crisis that I will likely go through (or am already in?) and I am also afraid of the mouth side effects and my dental health.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "What are the things that kept you feeling most confident during all of the physical changes from treatment?",
+      "url": "https://reddit.com/r/coloncancer/comments/1yaayji/what_are_the_things_that_kept_you_feeling_most/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My father-in-law is 80 years old and was diagnosed with stage IV colorectal cancer in June 2026, with multiple liver metastases and a suspected lung metastasis.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Looking for Guidance - Foundations/Programs",
+      "url": "https://reddit.com/r/coloncancer/comments/1yami43/looking_for_guidance_foundationsprograms/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I read that sometimes this turns out to be nothing, but other times it is a new tumor.",
+      "theme": null,
+      "dimension": "myths_mistakes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Indeterminate hypohancing 7 mm lesion after 8 rounds of FOLFOX",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybvwyh/indeterminate_hypohancing_7_mm_lesion_after_8/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "She said it’s rectal cancer and thinks treating it with chemo and radiation may do the trick but she is referring me today to a colorectal surgeon , oncologist , and radiation oncologist at Ohio state and genetic testing",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Newly diagnosed family",
+      "url": "https://reddit.com/r/coloncancer/comments/1yb6ruh/newly_diagnosed_family/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "So we started the treatment with FOLFIRI and since all mutations test came as negative the doctor recommended",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfiri"
+      ],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage 4 rectal cancer advice",
+      "url": "https://reddit.com/r/coloncancer/comments/1yazetv/stage_4_rectal_cancer_advice/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I'm a cancer survivor with an implanted chemo port, and I'm gathering experiences from women with chemo ports about bra comfort.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Bras and chemo ports: a short anonymous survey (moderator approved)",
+      "url": "https://reddit.com/r/coloncancer/comments/1y9bpvj/bras_and_chemo_ports_a_short_anonymous_survey/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My wife had this compression feeling in her chest and shortness of breath but everything with her heart checks out 100% fine but she is paused on her chemo pills.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Heart Issues on Capox",
+      "url": "https://reddit.com/r/coloncancer/comments/1yc2ioo/heart_issues_on_capox/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My sister was diagnosed with stage 3B colon cancer in June, colon resection done and has had 3 treatments of Folfox and is doing great, repeat CT showed a tumor left parabolic gutter and biopsy showed positive for cancer as well.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "folfox"
+      ],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Stage 3B colon cancer with positive DNA and parabolic gutter tumor",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybyz8m/stage_3b_colon_cancer_with_positive_dna_and/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "i’m really battling anxiety because I think I have mets in my brain.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Anxiety about undiagnosed mets",
+      "url": "https://reddit.com/r/coloncancer/comments/1yb1poa/anxiety_about_undiagnosed_mets/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My father was diagnosed with stage IV jejunal cancer last June, and I was wondering if we could arrange an online Zoom meeting where caregivers and patients could come together, share their experiences and information, and offer each other support.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Meeting Online",
+      "url": "https://reddit.com/r/coloncancer/comments/1ya0dp3/meeting_online/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Recovery been great, was out of hospital in 3 days and although still a bit sore i can easily walk 4-5 miles daily and eating/pooping great (certainly compared to before surgery as was losing a lot of blood from tumour regularly).",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Alcohol after surgery",
+      "url": "https://reddit.com/r/coloncancer/comments/1y8ar4w/alcohol_after_surgery/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My 76-year-old father has stage IV rectal cancer with multiple bilateral lung metastases and one liver lesion.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "coloncancer",
+      "postTitle": "Has anyone seen significant tumour shrinkage with FOLFIRI + Cetuximab as a second-line treatment? Have lung metastases ever reduced substantially or even disappeared?",
+      "url": "https://reddit.com/r/coloncancer/comments/1ybnvlq/has_anyone_seen_significant_tumour_shrinkage_with/",
+      "score": 0,
+      "author": "[deleted]"
+    }
+  ],
+  "themes": {
+    "physical": {
+      "label": "Physical symptoms & side effects",
+      "count": 32
+    },
+    "neuropathy": {
+      "label": "Peripheral neuropathy",
+      "count": 5
+    },
+    "cognitive": {
+      "label": "Chemo-brain / cognitive effects",
+      "count": 1
+    },
+    "logistical": {
+      "label": "Logistical barriers & access",
+      "count": 2
+    },
+    "emotional": {
+      "label": "Emotional & mental health",
+      "count": 3
+    },
+    "system": {
+      "label": "Healthcare system & care navigation",
+      "count": 33
+    },
+    "financial": {
+      "label": "Financial & insurance burden",
+      "count": 3
+    },
+    "worklife": {
+      "label": "Work, family & relationships",
+      "count": 9
+    },
+    "uncertainty": {
+      "label": "Diagnosis, prognosis & uncertainty",
+      "count": 23
+    }
+  }
+}
