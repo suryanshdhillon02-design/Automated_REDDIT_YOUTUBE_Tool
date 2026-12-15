@@ -1,0 +1,1224 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-15T20:59:57.301Z",
+    "cancerType": "breast",
+    "sources": [
+      {
+        "name": "YouTube",
+        "videosAnalyzed": 14,
+        "commentsAnalyzed": 205,
+        "quotesExtracted": 61
+      },
+      {
+        "name": "Reddit",
+        "postsAnalyzed": 43,
+        "quotesExtracted": 39
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "text": "I had an EMG up and down all 4 dudes of my legs 😢 I was diagnosed with severe neuropathy and told there was nothing they could do for me.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 33
+    },
+    {
+      "text": "My legs felt like they were on fire and pain that felt like a hammer was pounding on my feet.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 33
+    },
+    {
+      "text": "My fingertips were so numb that fussing with buttons and zippers was a bit of a challenge.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 26
+    },
+    {
+      "text": "Now it's hard to sleep because my ankles and feet get painful pins and needles, and restless legs.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 28
+    },
+    {
+      "text": "Thank you for confirmation that my experience with anastrozole and brain fog was real.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [
+        "anastrozole"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 12
+    },
+    {
+      "text": "The memory issues, word recall, distraction, retention of information and even cognitive processing has begun to interfere with daily functioning and my work.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 9
+    },
+    {
+      "text": "8 more years of anastrozole....🙄 between brain fog and lack of sleep due to hot flashes, I don't feel safe driving.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "anastrozole"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 13
+    },
+    {
+      "text": "My husband and I walk almost every day and we just started a qigong class which helps immensely with calming the body & mind; improves focus and minimizes anxiety.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 8
+    },
+    {
+      "text": "Thank you for affirming the cognitive difficulties (for me it’s holding detailed conversations, word loss/short term memory loss).",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 8
+    },
+    {
+      "text": "I basically stay home unless I have a doctor's appointment because it's just to painful going out.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 12
+    },
+    {
+      "text": "After the end of my chemo I asked my doctor how long until the numbness went away in my feet.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 7
+    },
+    {
+      "text": "I have to wear gloves when taking things from the fridge or the tips of my fingers burn.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 7
+    },
+    {
+      "text": "I had eight sessions of chemotherapy, (was hoping for twelve, but I developed CIPN), sixteen radiation treatments and I am currently on an every three weeks schedule of Herceptin infusions until the end of October.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [
+        "herceptin"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 12
+    },
+    {
+      "text": "When I told My oncologist about my confusion and brain fog she just asked if I wanted a brain scan she would order it.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 7
+    },
+    {
+      "text": "As someone living with metastatic breast cancer, I can reassure you that many survivors and warriors I have met and spoken with are very comfortable with the expression \"chemo brain\".",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Memory Loss and Breast Cancer Treatment: How to Manage and What to Expect",
+      "url": "https://www.youtube.com/watch?v=nurKMcOnwVQ",
+      "score": 6
+    },
+    {
+      "text": "I don't know of it was the chemo or the immunotherapy that has caused neuropathy but I have it my hands and feet.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 10
+    },
+    {
+      "text": "I have not found any thing that helps at this stage the depth of numb ness in much greater in the feet.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 5
+    },
+    {
+      "text": "No nausea yet but I am experiencing exhaustion, dry mouth, bones are hurting, hair has changed, a little stringy, not soft anymore, a little rash, nothing serious.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 10
+    },
+    {
+      "text": "I have Invasive Ductal carcinoma and has spread to my lymph nodes.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 10
+    },
+    {
+      "text": "In addition to the insomnia and hot flashes, I am going to be losing my keys for the next 5 year's?",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Memory Loss and Breast Cancer Treatment: How to Manage and What to Expect",
+      "url": "https://www.youtube.com/watch?v=nurKMcOnwVQ",
+      "score": 10
+    },
+    {
+      "text": "Today, 7 months after my last treatment I still have severe neuropathy in my feet and fingers.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 9
+    },
+    {
+      "text": "My doctor doesn't give a rat's ass about my chemo-brain.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Breast Cancer Answers®",
+      "videoTitle": "5 Ways to Fight Chemo Brain",
+      "url": "https://www.youtube.com/watch?v=tMEugbbLnO8",
+      "score": 4
+    },
+    {
+      "text": "After i came back from school, my father approached me and told me to talk to my mom more often as she is experiencing memory loss.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Memory Loss and Breast Cancer Treatment: How to Manage and What to Expect",
+      "url": "https://www.youtube.com/watch?v=nurKMcOnwVQ",
+      "score": 4
+    },
+    {
+      "text": "I want to minimize but literally my fingers turn white from lack of blood flow and not sure I could deal with that for 2 hours because I think that would cause nerve damage from the lack of blood flow.",
+      "theme": "neuropathy",
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 3
+    },
+    {
+      "text": "Im only 38, am on AI exemesten for two years now… brain fog is real problem for me.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 3
+    },
+    {
+      "text": "Thank you so much for this excellent video and validating our brain fog!!!",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 3
+    },
+    {
+      "text": "the chemo drugs I'm on cause cold sensitivity, so those gloves wouldn't prevent neuropathy for me.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 7
+    },
+    {
+      "text": "😮 I told her I was not having headaches or serious symptoms and declined the brain scan unless it got worse.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 7
+    },
+    {
+      "text": "I'm on Letrozole for 2 years now and the brain fog and memory lapses/loss is taking a toll on me.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [
+        "letrozole"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 2
+    },
+    {
+      "text": "I can’t even write a resume or have the energy to consistently walk my dog, can’t get a solids nights rest, focus on talking to my friends, work on art, read a book, eat food normally cuz it’s messing my guts up.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 2
+    },
+    {
+      "text": "I was given way too strong of chemo way too much Chemo about 8 years ago, it doesn’t go away, not for me, it’s very difficult for me to multitask and to concentrate, so difficult to learn anything new….I was put on SSI, can’t work, I am broke and in debt, I am single, so frustrated don’t know what to do to support myself.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Breast Cancer Answers®",
+      "videoTitle": "5 Ways to Fight Chemo Brain",
+      "url": "https://www.youtube.com/watch?v=tMEugbbLnO8",
+      "score": 1
+    },
+    {
+      "text": "I decided not to do radiation since that too may cause nerve damage .",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 0
+    },
+    {
+      "text": "My oncologist told me the meds for neuropathy only tend to help out with the painful and warm version, and not the numbing and tingling version.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 5
+    },
+    {
+      "text": "I heard the ice gloves and feet and head for 3 hours during chemo treatments 😢😢😢😢",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 0
+    },
+    {
+      "text": "It was likely compounded by my life-long, poor working memory.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Breast Cancer Answers®",
+      "videoTitle": "5 Ways to Fight Chemo Brain",
+      "url": "https://www.youtube.com/watch?v=tMEugbbLnO8",
+      "score": 0
+    },
+    {
+      "text": "I’m reassured that my problems with memory and organisation are not unusual.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Breast Cancer Answers®",
+      "videoTitle": "5 Ways to Fight Chemo Brain",
+      "url": "https://www.youtube.com/watch?v=tMEugbbLnO8",
+      "score": 0
+    },
+    {
+      "text": "I’m really want to stop this drug (Letrozole), but I’m scared.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [
+        "letrozole"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 5
+    },
+    {
+      "text": "I was not told about the adverse effect, memory loss, or cognitive changes.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 0
+    },
+    {
+      "text": "Advised me to take Dexametheson, for nausea and this made my sugars go way high.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 4
+    },
+    {
+      "text": "The neuropathy i get from the ongoing treatment with oxaliplatin is really becoming a big deal...",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "oxaliplatin"
+      ],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 4
+    },
+    {
+      "text": "Painfull, at times I would have to take pain meds, this started after first chemo round and lasted 6-7 days",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 4
+    },
+    {
+      "text": "It's so true, I have been watching my wife suffering from brutal chemotherapy",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Memory Loss and Breast Cancer Treatment: How to Manage and What to Expect",
+      "url": "https://www.youtube.com/watch?v=nurKMcOnwVQ",
+      "score": 4
+    },
+    {
+      "text": "Now it is worse even though my Doctor did take one infusion out of my chemo twice.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 3
+    },
+    {
+      "text": "I had my last chemo May 1 however my neuropathy is awful.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 3
+    },
+    {
+      "text": "The mental fog and fatigue keeps getting worse and I’ve changed AI’s with no luck.",
+      "theme": "physical",
+      "dimension": "failed_attempts",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 3
+    },
+    {
+      "text": "Imbdeeing this with my dad now.He tolerated the infusions pretty well.He' s on pills now and the capecitabine is creting havic with his body.He had really bad mouth ulcers and he lost 4 kgs in 2 weeks( 80 years old and already frail) .Now he has this neuropathy where his feet tingle burn and is in pain and his hands",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "capecitabine"
+      ],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 2
+    },
+    {
+      "text": "My feet, lower legs, fingers and lips are still neuropathy laced 3 months from my last session .No pain, but when is it going away?",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 2
+    },
+    {
+      "text": "My sister had chemotherapy for Mutiple Myeloma she is suffering from burning pain in her vigina.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 2
+    },
+    {
+      "text": "I had a tiny amount of neuropathy at the end of treatment (a few weeks of tingling feet, felt a bit like when you sit on them for too long) but otherwise no lasting impact 🙌",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Carla",
+      "videoTitle": "Do Cold Gloves REALLY Work During Chemotherapy? | My Honest Taxol &amp; Neuropathy Experience",
+      "url": "https://www.youtube.com/watch?v=YsQrEI1RHmI",
+      "score": 2
+    },
+    {
+      "text": "I had 4 doses of paclitaxel back in 2015 which has caused permanent neuropathy.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "paclitaxel"
+      ],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 1
+    },
+    {
+      "text": "I have had a gamut of drugs and lotions, acupuncture, massage, even Botox injected into the soles of my feet, which was up there with childbirth pain wise!!",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 1
+    },
+    {
+      "text": "Duloxetine lessened the tingling/pins and needles but my feet are constantly painful.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 1
+    },
+    {
+      "text": "I feel like my brain swelled and had stabbing pain in my head ever since.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Cancer Treatment Updates",
+      "videoTitle": "Chemo Brain Is Real (Here&#39;s Why)",
+      "url": "https://www.youtube.com/watch?v=FElArJxukIU",
+      "score": 1
+    },
+    {
+      "text": "I, too, have been suffering with Peripheral Neuropathy due to Taxol chemotherapy.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "taxol"
+      ],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 0
+    },
+    {
+      "text": "I think the fact that I type so much at work has made some of the side effects of the neuropathy in my hands.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 0
+    },
+    {
+      "text": "My mother also completed chemotherapy...she got ovarian cancer...we have done surgery too..after 1 yr completed she got right leg pain frequently....wat is the remedy for this...can u plzzz explain",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Peripheral Neuropathy: My Side Effect from Cancer Treatment | The Patient Story",
+      "url": "https://www.youtube.com/watch?v=NIGsvYGwSdk",
+      "score": 0
+    },
+    {
+      "text": "I had almost given up hope of living without nerve pain, but now I feel brand new.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 0
+    },
+    {
+      "text": "I finished my chemo treatment in October last year and since then I’ve been struggling with neuropathy.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 0
+    },
+    {
+      "text": "I have pain mainly left foot :/ 6 years after treatment.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 0
+    },
+    {
+      "text": "It may work if they put the needles directly on the bottom pads of your feet, but it was too painful for me to endure.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Dr. Amy - Cancer Researcher & Cancer Survivor",
+      "videoTitle": "How to Fix Chemo Neuropathy (Symptoms and Treatment)",
+      "url": "https://www.youtube.com/watch?v=uPFMtFljVFw",
+      "score": 0
+    },
+    {
+      "text": "I have been on Anastrozole for 3 months and already can't wait to get off this drug.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [
+        "anastrozole"
+      ],
+      "source": "youtube",
+      "channel": "Yerbba – Breast Cancer",
+      "videoTitle": "Brain Fog and Memory Problems From Aromatase Inhibitors: You&#39;re Not Imagining It!",
+      "url": "https://www.youtube.com/watch?v=t3Tt_TaudeY",
+      "score": 0
+    },
+    {
+      "text": "I can't remember if he asked me whether I'm a natural blonde but I ended up saying that I dye my hair.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Sad about the hair questions during the date. Did he suspect I was wearing the wig?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ykzo0d/sad_about_the_hair_questions_during_the_date_did/",
+      "score": 40,
+      "author": "[deleted]"
+    },
+    {
+      "text": "(My default response is to focus on other people and what they’re dealing with for distraction/to take my mind off of my own situation.)",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Anyone else struggling with this weird liminal space after diagnosis?",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl3y9o/anyone_else_struggling_with_this_weird_liminal/",
+      "score": 14,
+      "author": "[deleted]"
+    },
+    {
+      "text": "The appointment on 10/4 was with Samsung Medical Center, which is the hospital I ultimately went with.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Cancer Treatment in Korea",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl5uzb/cancer_treatment_in_korea/",
+      "score": 18,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I couldn't even get an appointment until 10/13/26 in the US for my first consultation.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Cancer Treatment in Korea",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl5uzb/cancer_treatment_in_korea/",
+      "score": 18,
+      "author": "[deleted]"
+    },
+    {
+      "text": "But this is still massively less than I would've spent in the US, probably even with insurance.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Cancer Treatment in Korea",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl5uzb/cancer_treatment_in_korea/",
+      "score": 18,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I worry about losing my hair, and I think one of the biggest things I struggle with is the feeling of helplessness.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Anyone else struggling with this weird liminal space after diagnosis?",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl3y9o/anyone_else_struggling_with_this_weird_liminal/",
+      "score": 14,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I had my port placed today and when I returned to the recovery area the nurse commented that the upper incision was larger than they normally see.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Question about my port incisions",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl7991/question_about_my_port_incisions/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My DCIS was in one breast, no spread, clear lymph nodes, negative margins.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "How do you weigh risks and benefits when you're an outlier?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylih5z/how_do_you_weigh_risks_and_benefits_when_youre_an/",
+      "score": 7,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Hot flashes and fatigue are awful, but they are not reason enough for me to consider anything risky.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "How do you weigh risks and benefits when you're an outlier?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylih5z/how_do_you_weigh_risks_and_benefits_when_youre_an/",
+      "score": 7,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’m nervous but excited to get through radiation so I can focus on healing up, rebuilding strength, and prepare for my DIEP flap in summer.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Reconstruction: Areola Tattoos",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylpatp/reconstruction_areola_tattoos/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I just wrapped up my first week of AC chemo and learning how to keeping my nausea at bay was a full on project.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Anyone Else Crave Red Meat???",
+      "url": "https://reddit.com/r/breastcancer/comments/1yld41i/anyone_else_crave_red_meat/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I couldn't stop laughing picturing what the shopper must have thought—only to pull up and realize it wasn't a pregnant woman having wild cravings or a family ordering for Monday Night (American) Football, just a middle-aged lady surviving chemo.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Anyone Else Crave Red Meat???",
+      "url": "https://reddit.com/r/breastcancer/comments/1yld41i/anyone_else_crave_red_meat/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I don't know how it all works with time off work needed for surgery for a mammoplasty/lumpectomy and radiation therapy treatment.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Do you need to take time off work during or after radiation therapy treatment?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylhtcf/do_you_need_to_take_time_off_work_during_or_after/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "its very nerve wrecking because before that we assumed the cancer hadn’t spread because the tumor was very small and a surgery was planned.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Further testing needed after PET scan because there was activity in the lungs..",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylfrru/further_testing_needed_after_pet_scan_because/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I am absolutely willing to undergo chemotherapy if it provides a meaningful survival benefit.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Surgery first versus neoadjuvant chemotherapy for stage 2a ER+/PR+/HER2- breast cancer? Conflicting recommendations",
+      "url": "https://reddit.com/r/breastcancer/comments/1yle4bm/surgery_first_versus_neoadjuvant_chemotherapy_for/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "However, I want to understand whether it is truly necessary in my particular situation and whether doing surgery first would allow for a more individualized treatment decision.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Surgery first versus neoadjuvant chemotherapy for stage 2a ER+/PR+/HER2- breast cancer? Conflicting recommendations",
+      "url": "https://reddit.com/r/breastcancer/comments/1yle4bm/surgery_first_versus_neoadjuvant_chemotherapy_for/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My wife is starting chemotherapy on Thursday and we just got the cold cap delivered and Penguin is recommending 50-60lbs of dry ice.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Penguin Cold Cap Dry Ice question",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl79z3/penguin_cold_cap_dry_ice_question/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Today i had an appointment with my family doctor regarding the pain in my breast and some other annoying symptoms I have been dealing with lately (fatigue, constipation, ...).",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "My family doctor hasn't been receiving any updates from the hospital",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl0lee/my_family_doctor_hasnt_been_receiving_any_updates/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Basically I had to spend most of m appointment time going through updates about what has happened (which is frustrating cause I had to go back to work and didn't have much time).",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "My family doctor hasn't been receiving any updates from the hospital",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl0lee/my_family_doctor_hasnt_been_receiving_any_updates/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "the past few days I've had horrible insomnia, even though I was sleeping well before taking tamoxifen.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "tamoxifen"
+      ],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Tamoxifen and sleep (pre-menopausal)",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylmvg2/tamoxifen_and_sleep_premenopausal/",
+      "score": 3,
+      "author": "[deleted]"
+    },
+    {
+      "text": "For context: I was diagnosed with triple-positive IDC last December (21mm tumor, no lymph node involvement).",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Small hard lump near my armpit 4 months after radiation – anyone else had this?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylh0am/small_hard_lump_near_my_armpit_4_months_after/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I already have an appointment next week to get it checked out, so I will definitely have a doctor look at it.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Small hard lump near my armpit 4 months after radiation – anyone else had this?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylh0am/small_hard_lump_near_my_armpit_4_months_after/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "In the meantime, I'm spiraling a bit and terrified it could be a (lymph node) recurrence 🥺 Could this just be a delayed side effect of surgery or radiation?",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Small hard lump near my armpit 4 months after radiation – anyone else had this?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylh0am/small_hard_lump_near_my_armpit_4_months_after/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Trying not to panic while waiting for my appointment next week—has anyone experienced something similar that turned out to be benign?",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Small hard lump near my armpit 4 months after radiation – anyone else had this?",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylh0am/small_hard_lump_near_my_armpit_4_months_after/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My oncologist is pushing back against omitting Carboplatin from my neoadjuvant treatment plan (recommending **TCHP** instead of **THP**).",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "carboplatin"
+      ],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Wanting THP instead of TCHP",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl5ziu/wanting_thp_instead_of_tchp/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My goal is to avoid the added toxicity of platinum chemotherapy and reduce the risk of severe, long-term side effects if THP can give me comparable results.",
+      "theme": "physical",
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Wanting THP instead of TCHP",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl5ziu/wanting_thp_instead_of_tchp/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I have my first breast MRI on Friday and I am so anxious that it’s going to show that my cancer is like all throughout my breast or in my lymph nodes.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Breast mri",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylqjqb/breast_mri/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I am still waiting to see my BI-RADS score to see what I am really dealing with here, but for now I am pretending it is scar tissue from a DEIP Flap surgery.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "MRI Results",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylfymv/mri_results/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’ve also been on Faslodex for four months and have been experiencing brain fog, memory problems, fatigue, and some pain.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "faslodex"
+      ],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Tips on starting kisqali",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylay7u/tips_on_starting_kisqali/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "The fatigue may also be related to radiation, which I finished exactly three months ago.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Tips on starting kisqali",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylay7u/tips_on_starting_kisqali/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I scheduled an appointment at a center that specializes in breast cancer.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "I don’t have an answer yet but I’m terrified.",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl76gx/i_dont_have_an_answer_yet_but_im_terrified/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I can’t even remember the whole conversation with the doctor because I went blank and I cried a river but I do remember that the lump is actually lumps (I just remember multiple) and she ordered a biopsy for both.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "I don’t have an answer yet but I’m terrified.",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl76gx/i_dont_have_an_answer_yet_but_im_terrified/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "They offered that if I want to know they can schedule a early appointment or I can keep the January appointment that I already have - I have lupus so it my follow up for my lupus and fibromyalgia (no relate to this).",
+      "theme": "system",
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "I don’t have an answer yet but I’m terrified.",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl76gx/i_dont_have_an_answer_yet_but_im_terrified/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Side note: the reason I'm asking is because I want to take a Norwegian rosemaling course at the end of radiation but am not sure I'll have full use of my right/dominant hand.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Radiation and dominant arm/hand",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl58vv/radiation_and_dominant_armhand/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "“T4” is written on a referral, but we haven’t received a confirmed overall stage.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Supporting a relative with ER-positive breast cancer who has just started chemotherapy",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl067j/supporting_a_relative_with_erpositive_breast/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’d appreciate hearing from anyone with a similar diagnosis about their experience during the first few chemotherapy cycles, especially what their family or caregivers did that helped them feel more comfortable and supported.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "Supporting a relative with ER-positive breast cancer who has just started chemotherapy",
+      "url": "https://reddit.com/r/breastcancer/comments/1yl067j/supporting_a_relative_with_erpositive_breast/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I had no other symptoms of a clot, no swelling, redness, pain, etc.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "PSA - if you have port and experience pressure in your ears and neck",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylpmg7/psa_if_you_have_port_and_experience_pressure_in/",
+      "score": 0,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My blood pressure, heart rate, etc were all fine in my dr visits and my port works fine.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "PSA - if you have port and experience pressure in your ears and neck",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylpmg7/psa_if_you_have_port_and_experience_pressure_in/",
+      "score": 0,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Last Friday I went into the ER and got a CT scan that was inconclusive they recommended an ultrasound but I opted to do that with my cancer care team.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "breastcancer",
+      "postTitle": "PSA - if you have port and experience pressure in your ears and neck",
+      "url": "https://reddit.com/r/breastcancer/comments/1ylpmg7/psa_if_you_have_port_and_experience_pressure_in/",
+      "score": 0,
+      "author": "[deleted]"
+    }
+  ],
+  "themes": {
+    "physical": {
+      "label": "Physical symptoms & side effects",
+      "count": 41
+    },
+    "neuropathy": {
+      "label": "Peripheral neuropathy",
+      "count": 7
+    },
+    "cognitive": {
+      "label": "Chemo-brain / cognitive effects",
+      "count": 19
+    },
+    "logistical": {
+      "label": "Logistical barriers & access",
+      "count": 0
+    },
+    "emotional": {
+      "label": "Emotional & mental health",
+      "count": 4
+    },
+    "system": {
+      "label": "Healthcare system & care navigation",
+      "count": 14
+    },
+    "financial": {
+      "label": "Financial & insurance burden",
+      "count": 1
+    },
+    "worklife": {
+      "label": "Work, family & relationships",
+      "count": 4
+    },
+    "uncertainty": {
+      "label": "Diagnosis, prognosis & uncertainty",
+      "count": 6
+    }
+  }
+}
