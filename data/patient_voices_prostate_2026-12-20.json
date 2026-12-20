@@ -1,0 +1,1556 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-20T07:26:10.144Z",
+    "cancerType": "prostate",
+    "sources": [
+      {
+        "name": "YouTube",
+        "videosAnalyzed": 20,
+        "commentsAnalyzed": 472,
+        "quotesExtracted": 79
+      },
+      {
+        "name": "Reddit",
+        "postsAnalyzed": 46,
+        "quotesExtracted": 50
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "text": "As a former health insurance broker, EVERY HMO health plan that I ever reviewed defines 'medically necessary' as 'the least aggressive, least expensive treatment options available'.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 188
+    },
+    {
+      "text": "If I order a diagnostic study such as a PET scan or MRI, or an IV chemotherapy medication agent, with a G plan there is no authorization process and these items will be paid for (assuming I am practicing within accepted guidelines).",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 166
+    },
+    {
+      "text": "He had continuous hot flashes, had the breast enlargement, testicles shrunk to nothing, cried at the drop of a hat ...he had radiation and we've had a couple good years, but now his numbers are going back up.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 163
+    },
+    {
+      "text": "All my medications are covered with the exception of a 100-dollar deductible at the beginning of the year.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 64
+    },
+    {
+      "text": "I'm on Lupron, and it's taken away any motivation that I have to do anything, let alone weight training.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [
+        "lupron"
+      ],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 63
+    },
+    {
+      "text": "Our total out of pocket (after annual deductible) was about $30.",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 28
+    },
+    {
+      "text": "In 2013, my husband was diagnosed with a terminal, metastasized, primary liver cancer, he was gone in 4 months; and, had previously had many treatments for skin cancers, including costly surgeries.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 28
+    },
+    {
+      "text": "Two years after he died, I was diagnosed with triple negative breast cancer and was under treatment for 15 months, including 15 months chemo, 35 radiation treatments, and surgery.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 28
+    },
+    {
+      "text": "My total outof pocket after annual deductible was about $30 also (some kind of funny thing slipped through somehow).",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 28
+    },
+    {
+      "text": "I’ve been on Lupron for over 2 years and Abiraterone for over a year noticed the loss of muscle and of course the fatigue.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "lupron",
+        "abiraterone"
+      ],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 24
+    },
+    {
+      "text": "I've been on hormones for six months since diagnosed with Stage 3a prostate cancer and now about to start 37 daily doses of radio to prostate plus pelvic lymph nodes.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 23
+    },
+    {
+      "text": "Seven years later, I was diagnosed with radiation cystitis of the bladder.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 23
+    },
+    {
+      "text": "I'm better than most men in exercise commitment, but am human and worry about long term focus.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 16
+    },
+    {
+      "text": "One thing that many videos from many doctors faile to give much information on is a radiation bladder burn, which happened to me.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 20
+    },
+    {
+      "text": "Again, enormously helpful BUT I am angry that the importance of weight training was not emphasised to me.",
+      "theme": "emotional",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 15
+    },
+    {
+      "text": "With the onset of fatigue, I was unable to run my usual 6K every 3rd day.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 15
+    },
+    {
+      "text": "I was diagnosed 5 years ago in January and decided on radiation and hormone treatment.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 14
+    },
+    {
+      "text": "I had diarrhoea after day 3,fatigue and wanting to pee all the time,especiallyat night .",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "North Central and East London Cancer Alliance",
+      "videoTitle": "What happens after your prostate radiotherapy treatment",
+      "url": "https://www.youtube.com/watch?v=gw3VglxoIiU",
+      "score": 14
+    },
+    {
+      "text": "PSA of 1250, mets in bones all over my body, lymph nodes, lungs as well.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Symptoms That Led to My Stage 4 Prostate Cancer Diagnosis (EXTREME FATIGUE!)",
+      "url": "https://www.youtube.com/watch?v=2Mey6rPUumA",
+      "score": 11
+    },
+    {
+      "text": "The Hot Flashes are maybe 10-15 per day and during the night which disrupts my sleep greatly.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 10
+    },
+    {
+      "text": "After Biopsies, PET Scans, tests and Doctor visits too numerous to mention and 45 radiation treatments and T-blocker pills , My out of pocket costs over the last 4 months were under $2,500.",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 5
+    },
+    {
+      "text": "1 You get the result already we are wound up like 8 day clocks because we have been on the internet 2 Numb from shock all the thoughts from early death to loosing your sex life and being a man.",
+      "theme": "neuropathy",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "HDR Brachytherapy Side Effects vs. Other Treatments | Ask a Prostate Expert, Dr. Jeffrey Demanes",
+      "url": "https://www.youtube.com/watch?v=zeYzdSoiodY",
+      "score": 5
+    },
+    {
+      "text": "I'll take Chemo but you can forget that hormone shit....",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Tips for Managing Hormone Therapy Side Effects | Ask a Prostate Cancer Expert, Mark Scholz, MD",
+      "url": "https://www.youtube.com/watch?v=IsAkAvIMB0A",
+      "score": 4
+    },
+    {
+      "text": "I've been referred to an Oncologist and after a consultation will begin Radiation treatment.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 9
+    },
+    {
+      "text": "I HAVE HAD a quad bypass, A TUMOR ON MY pituitary gland, Bladder and Kidney Stone operations and almost no out of pocket expenses.",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 4
+    },
+    {
+      "text": "I can't afford to retire since my work insurance pays 100%.",
+      "theme": "logistical",
+      "dimension": "logistical_friction",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 3
+    },
+    {
+      "text": "My wife was diagnosed with stage 3 lung cancer about a year before getting Medicare so she was on a good employer insurance.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 7
+    },
+    {
+      "text": "I don't need a referral to see a specialist if in network.",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 2
+    },
+    {
+      "text": "Year 1 docs, surgeries and chemo was 220K billed, 160K paid, we paid $6750 max out of pocket.",
+      "theme": "logistical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 2
+    },
+    {
+      "text": "As with many here, neither my urologist or radiation oncologist talked about fatigue and the importance of exercise/weight training.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 6
+    },
+    {
+      "text": "I had a urologist, an oncologist, two surgeons, 7 operations, 6 months in 3 hospitals, chemo for four months 3 days a week, and home nursing for 30 visits over 2 months.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 6
+    },
+    {
+      "text": "My doctor is trying to find a way to get a positive air flow into the MRI because claustrophobia, severe pain (while on my back) and sleep apnea make sedation close to impossible.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "HDR Brachytherapy Side Effects vs. Other Treatments | Ask a Prostate Expert, Dr. Jeffrey Demanes",
+      "url": "https://www.youtube.com/watch?v=zeYzdSoiodY",
+      "score": 6
+    },
+    {
+      "text": "I was on hormone shots on elegard for 6 months and the first 3 months wasn't bad the last 3 months I had some mood swings never any hot flashes and didn't really feel that much of fatigue however I was always someone who worked out and right when I started the shots my gym closed so it took me four months to get to a new gym.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 5
+    },
+    {
+      "text": "I hate this i been on lupron shot for 4 months and its destroying my relationship both mentally and intimidately.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [
+        "lupron"
+      ],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 5
+    },
+    {
+      "text": "I have prostate cancer stage 3 with radiation therapy all this has affected my life miserablely",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 5
+    },
+    {
+      "text": "A Medicare Advantage plan + Cancer policy might be the *least expensive* total cost, but I am seeing in other videos that many hospitals are no longer accepting Advantage plans coverage due to their burdensome pre-authorization processes and higher incidences of fraud.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 5
+    },
+    {
+      "text": "I commented on your last video about how a patient navigator at my hospital strongly suggested traditional Medicare with a Plan G because I will need chemotherapy for the rest of my life.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 5
+    },
+    {
+      "text": "We are told the best action is to exercise and somehow push through the fatigue.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "University of California Television (UCTV)",
+      "videoTitle": "Managing ADT-Related Adverse Effects of Prostate Cancer",
+      "url": "https://www.youtube.com/watch?v=hpu3aBQc2a0",
+      "score": 4
+    },
+    {
+      "text": "Had BPH urinary symptoms (weak stream) before I chose radiation for my prostate cancer.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 4
+    },
+    {
+      "text": "(But I hope I don't ever develop chronic kidney disease, because chronic dialysis appears to be pricey on my plan.) Best wishes to your dear mom with her chemo and cancer regimen.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 4
+    },
+    {
+      "text": "My problem is severe fatigue, and I've been signed off work until couple of weeks after the treatment finishes with option to extend if necessary.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "North Central and East London Cancer Alliance",
+      "videoTitle": "What happens after your prostate radiotherapy treatment",
+      "url": "https://www.youtube.com/watch?v=gw3VglxoIiU",
+      "score": 4
+    },
+    {
+      "text": "Well, sure but between that and the total fatigue, and I mean for the first year it was awful.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 3
+    },
+    {
+      "text": "Your videos are great…thanks…my doc did not tell me anything…the side effects are a pain…toooo weak to work out …finally getting started…hot flashes and many trips to the bathroom ruined the good nite sleep….",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Tips for Managing Hormone Therapy Side Effects | Ask a Prostate Cancer Expert, Mark Scholz, MD",
+      "url": "https://www.youtube.com/watch?v=IsAkAvIMB0A",
+      "score": 3
+    },
+    {
+      "text": "My dad had prostectomy about 3.5 weeks ago and his doctor recommends 7 weeks 5 times a week radiation therapy.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 3
+    },
+    {
+      "text": "I’m 74 years old and I am waiting on my prostate biopsy results probably do next week.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 3
+    },
+    {
+      "text": "I am praying every night my biopsy comes back negative.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 3
+    },
+    {
+      "text": "Apart from fatigue, urinary urgency and the runs I put on 3 stone weight and lost significant strength.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "North Central and East London Cancer Alliance",
+      "videoTitle": "What happens after your prostate radiotherapy treatment",
+      "url": "https://www.youtube.com/watch?v=gw3VglxoIiU",
+      "score": 3
+    },
+    {
+      "text": "My husband got his first hormone injection in December started getting hot flushes, behavior problem for the worse that I don't recognise who he is.mood swing is bad.1st chemotherapy in Feb'25, is the behavior normal?",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 2
+    },
+    {
+      "text": "I’ve had no side effects compared to some men who had photon radiation treatment.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 2
+    },
+    {
+      "text": "What I have been struggling with to date, is the persistent and intense rectal burning, painful passage of stools.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 2
+    },
+    {
+      "text": "This was very informative and when I worked for health insurance companies, decades ago, I never liked HMO types of companies.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 2
+    },
+    {
+      "text": "😊Can you tell me what the difference is between speaking with an agent versus a broker about insurance?",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 2
+    },
+    {
+      "text": "Can I use both the one time welcome to medicare visit and the annual wellness visit during my first year of Medicare, allowing me to have two covered doctor visits without paying into the annual deductible?",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 2
+    },
+    {
+      "text": "My prostate cancer treatments have enlarged my stomach and as a consequence the muscles in my back are very painful.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 1
+    },
+    {
+      "text": "PSA numbers came up again did eight weeks radiation,two weeks casodex,and I will be on lupron for a year.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "casodex",
+        "lupron"
+      ],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 1
+    },
+    {
+      "text": "I had terrible hot flashes after having Prostap injections for my prostat cancer.When my appointment arrived with the oncologists I was so pleased he prescribed Medroxy progesterone 10 mg daily and the hot flashes disappeared.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Tips for Managing Hormone Therapy Side Effects | Ask a Prostate Cancer Expert, Mark Scholz, MD",
+      "url": "https://www.youtube.com/watch?v=IsAkAvIMB0A",
+      "score": 1
+    },
+    {
+      "text": "Hello Respected sir , my father suffering from meta stage his psa level is 267 He has taken radiation therapy before 1 month but its side effects are increasing and are not able to control it.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 1
+    },
+    {
+      "text": "We recently switched from original Medicare with BC/BS as a secondary insurance, to G.E.H.A.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Medicare on Video - Medicare Specialist",
+      "videoTitle": "⚠️ Horrible Cancer Coverage with Medicare Advantage Plans | This Could Cost You Everything",
+      "url": "https://www.youtube.com/watch?v=QDIRJhi0jy8",
+      "score": 1
+    },
+    {
+      "text": "Should I continue to keep her on my insurance or should I have her get all the Plan A /B / D / Medigap anyway just to avoid any issues?",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Medicare Specialist - Abt Insurance Agency",
+      "videoTitle": "Medicare Supplement coverage denied? Why insurance companies deny you (and what to do about it).",
+      "url": "https://www.youtube.com/watch?v=iHQdxXXdiQo",
+      "score": 1
+    },
+    {
+      "text": "My understanding was California also allowed you to sign up for Medigap insurance for up to 30 days after your birthday each year with guaranteed acceptance.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Medicare Specialist - Abt Insurance Agency",
+      "videoTitle": "Medicare Supplement coverage denied? Why insurance companies deny you (and what to do about it).",
+      "url": "https://www.youtube.com/watch?v=iHQdxXXdiQo",
+      "score": 1
+    },
+    {
+      "text": "This helped me confirm my opinion because I pretty much know I will have to meet my deductible every year.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 1
+    },
+    {
+      "text": "I retire next year and am well off so for me it will be the hybrid physicians select G with a three year deductible that vanishes and appears gives a nice discount thereafter .",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 1
+    },
+    {
+      "text": "The main side effects were 1) fatigue, 2) hardly any stamina, I get breathless very easily and 3) ED.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "North Central and East London Cancer Alliance",
+      "videoTitle": "What happens after your prostate radiotherapy treatment",
+      "url": "https://www.youtube.com/watch?v=gw3VglxoIiU",
+      "score": 1
+    },
+    {
+      "text": "And the advantage, me without insurance, the price is very affordable.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Patient Story",
+      "videoTitle": "Symptoms That Led to My Stage 4 Prostate Cancer Diagnosis (EXTREME FATIGUE!)",
+      "url": "https://www.youtube.com/watch?v=2Mey6rPUumA",
+      "score": 1
+    },
+    {
+      "text": "Scholz, so I started weight training last January, with a trainer, and now both my shoulder joints are screaming with pain.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 0
+    },
+    {
+      "text": "Any advice on what to do for debilitating shoulder (and hip and knee) pain, none of which I had before Lupron?",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [
+        "lupron"
+      ],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Reducing Side Effects of Hormone Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=efza9vq-cg8",
+      "score": 0
+    },
+    {
+      "text": "Since then I have been experiencing pretty substantial hair loss.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Tips for Managing Hormone Therapy Side Effects | Ask a Prostate Cancer Expert, Mark Scholz, MD",
+      "url": "https://www.youtube.com/watch?v=IsAkAvIMB0A",
+      "score": 0
+    },
+    {
+      "text": "(And define \"intermittent\"-my doctor wants to do 9 months of ADT and then a holiday.)",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "youtube",
+      "channel": "University of California Television (UCTV)",
+      "videoTitle": "Managing ADT-Related Adverse Effects of Prostate Cancer",
+      "url": "https://www.youtube.com/watch?v=hpu3aBQc2a0",
+      "score": 0
+    },
+    {
+      "text": "Diarrhea started during IMRT and continued for nine months until I began using Psyllium and probiotic.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "I was diagnosed with radiation proctitis in January’26.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "I had radiation therapy 3 years ago now i live with pelvic noralgia witch limits me from walking for a short time , im in a lot of pain",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "I did also feel the fatigue the first week, but at 77 years old that isn't a new thing.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "BTW, my cancer was diagnosed when I was 67 via PSA and biopsy.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "Urology let me go and sent me off to Radiation Oncology at what I hope was just at the right time.",
+      "theme": null,
+      "dimension": "desired_outcomes",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "External beam radiation burnt 2 of our friends testicles, penis and bottoms black.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "Side Effects of Radiation Therapy for Prostate Cancer | Prostate Cancer Staging Guide",
+      "url": "https://www.youtube.com/watch?v=blQCmC2_ioM",
+      "score": 0
+    },
+    {
+      "text": "Hi Stephanie, If I have a High Deductible Plan G and want to switch back to a regular plan G a few years later, does that require underwriting approval ?",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Medicare Specialist - Abt Insurance Agency",
+      "videoTitle": "Medicare Supplement coverage denied? Why insurance companies deny you (and what to do about it).",
+      "url": "https://www.youtube.com/watch?v=iHQdxXXdiQo",
+      "score": 0
+    },
+    {
+      "text": "It's easy to finger the insurance carriers but our legislators in their greed and incompetence are the idiots that created this nightmare.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Medicare Specialist - Abt Insurance Agency",
+      "videoTitle": "Medicare Supplement coverage denied? Why insurance companies deny you (and what to do about it).",
+      "url": "https://www.youtube.com/watch?v=iHQdxXXdiQo",
+      "score": 0
+    },
+    {
+      "text": "I have Medicare only and I like it for the ability to choose my own doctors and to make appointments without referral.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "The Retirement Nerds",
+      "videoTitle": "The Battle of Cancer Coverage: Medicare Advantage vs. Medicare Supplement",
+      "url": "https://www.youtube.com/watch?v=2YCI8m0Ol18",
+      "score": 0
+    },
+    {
+      "text": "I still have some fatique mid day and my appetite has shrunk but nothing of concern.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "youtube",
+      "channel": "Prostate Cancer Research Institute",
+      "videoTitle": "HDR Brachytherapy Side Effects vs. Other Treatments | Ask a Prostate Expert, Dr. Jeffrey Demanes",
+      "url": "https://www.youtube.com/watch?v=zeYzdSoiodY",
+      "score": 0
+    },
+    {
+      "text": "OK OK I admit it’s not worth getting prostate cancer to get your hair back, but s as far as side effects go….",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Hope",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ykvgai/hope/",
+      "score": 66,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I was 65 at the time and was out from work from my fourth hand surgery due to severe osteoarthritis.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Have stage 4 metastatic prostate cancer and having problems dealing with terminal illness",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ylyn6e/have_stage_4_metastatic_prostate_cancer_and/",
+      "score": 32,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I have my regular 90 day appointment tomorrow and I’m interested to see what comes next, if anything.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking now it’s likely - BCR. Here we go…",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yl8bp2/thinking_now_its_likely_bcr_here_we_go/",
+      "score": 16,
+      "author": "[deleted]"
+    },
+    {
+      "text": "A lot of discussions about prostate cancer understandably focus on diagnosis, treatment options, and test results, but I imagine there's also a learning curve when it comes to adjusting to everyday life.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "What's something about prostate cancer treatment that you wish you'd known before starting?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ym29h4/whats_something_about_prostate_cancer_treatment/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I take Wellbutrin 100 XR for the depression and Adderall 10 mg ER, which helps with energy and focus, and I’ve been lifting weights since March (good baseline BMD), so I *can* function, travel, and exercise—but I feel like I’m just slogging through life.",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "On top of QoL, there are competing risks: my BP is up, my Lp(a) is elevated (99 mg/dL), and I worry about CV/cognitive risks and permanent or incomplete T recovery (which, for me, would be a complete nightmare) at my age if I push to 24 months (even on Orgovyx).",
+      "theme": "cognitive",
+      "dimension": "pain_point",
+      "drugs": [
+        "orgovyx"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "called in October, and said “Gleason 7 4+3 psa 12 bilateral, I’ll schedule surgery for the new year.”.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Surgery vs radiation or any other options",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ym11l3/surgery_vs_radiation_or_any_other_options/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I posted almost two years ago when my dad was initially diagnosed at 59 with Gleason 9, stage IV prostate cancer with extensive bone and lymph node metastases.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Gleason 9 Update – Suspected small cell transformation with extensive liver metastases",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ylgrjx/gleason_9_update_suspected_small_cell/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Last week we found out it had spread to his skull and dura, and yesterday’s scans showed innumerable lesions throughout his liver, which is now enlarged.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Gleason 9 Update – Suspected small cell transformation with extensive liver metastases",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ylgrjx/gleason_9_update_suspected_small_cell/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I have a telephone appointment with my local urologist next week.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "First post surgery PSA result",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ykpm6i/first_post_surgery_psa_result/",
+      "score": 8,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’d really appreciate hearing from guys who have navigated this exact gray zone—especially anyone balancing aggressive biopsy features against modern imaging/RT and tough QoL side effects.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’ve never had clinical depression before, and now I’m dealing with persistent low mood, irritability, poor sleep, anemia/shortness of breath, cognitive blunting, and a real loss of drive and sense of self.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "When I look at the oncology side—modern dose-escalated RT with a nodal boost, darolutamide radiosensitization already banked during RT, an ArteraAI Low Risk score, and the diminishing returns seen in MARCAP/PCS IV—the extra 10-year distant metastasis risk of stopping at 12 vs.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "darolutamide"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I also figure that with 3-month PSA monitoring and early PSMA PET if PSA ever rises years from now, oligometastatic recurrence could potentially be hit with SBRT (STOMP-style) rather than automatic lifelong ADT.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Thinking of stopping ADT short - I need help making the decision",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn3t1k/thinking_of_stopping_adt_short_i_need_help_making/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I'm particularly concerned about the ED side effects of surgery and am increasingly considering radiation.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "45 years old, Gleason 3+4 – why not radiotherapy?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymcwck/45_years_old_gleason_34_why_not_radiotherapy/",
+      "score": 6,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I just got off the phone with an advisor that explained to me it will be hard to find a life insurance policy to cover me even though the cancer has been removed and all margins are clear.",
+      "theme": "financial",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "PC and life insurance",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymfekj/pc_and_life_insurance/",
+      "score": 5,
+      "author": "[deleted]"
+    },
+    {
+      "text": "The oncologist told me that the bladder does not need 100% full, when I was doing planning sessions, it was full, the leading therapist told me that i could less water,",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Vmat preparation",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ykadwm/vmat_preparation/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Also his weight is not increasing, so the doctor suggested a biopsy, which my father declined.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "After that, those hard days of his pelvic MRI - it was hard because they wanted the rectum to be clean to see the pelvis, so they gave motion medicines which cause him weakness too, and also one day earlier we couldn't give him anything solid to eat, which I feared would make him weak.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Now the doctor said to know the type and to start treatment, we must have to do a biopsy.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Then my father again said no to biopsy and he talked to his elder brother.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "He said \"cher char mat karo, biopsy na karwao.\" Then My brother made our father understand a lot.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Some said it should be done and some said \"biopsy ke baad cancer phel jata hai.\" And I talked to my uni friend, her mother also had breast cancer, and after talking she said she feels that after biopsy, her mama's cancer spread faster, I mean before it was not growing that fast.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Then I talked to my one cousin, she said don't get the biopsy done.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "And the appointment has also been taken by my brother in a day or two.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Actually I also searched and it says cancer does not spread from biopsy, it's a myth, but why are all people saying this?",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Also on top of that I have researched about biopsy, it says transperineal has low risk of infection and transrectal has high risk of infection.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "And I talked to my brother, he said the biopsy is transrectal, which I feared more.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "So now if any of you know something good about biopsy, please tell me your experiences.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Transrectal Biopsy 67M",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjtzm2/transrectal_biopsy_67m/",
+      "score": 4,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I also had a PSMA PET scan in September, and it was clear.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Dropping PSA. Recurrence later on?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymps1o/dropping_psa_recurrence_later_on/",
+      "score": 3,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My MRI came back PI-RADS 4, and I’ve been going down the rabbit hole since.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Is there any hope ?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ympdsu/is_there_any_hope/",
+      "score": 3,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My question: does anyone have experience using the “PREDICT Prostate” tool developed by the UK’s Cambridge University to review options with their relevant physician (urologist, radiation oncologist, other)?",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "PREDICT Prostate tool?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yl2cf8/predict_prostate_tool/",
+      "score": 3,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Since I am in greater New York City, I’m especially interested if anyone has experience with medical centers/physicians in the NYC area applying PREDICT Prostate results to determine an appropriate approach for themselves (of course along with their biopsy specifics and possibly genomic tests like Decifer) —but anywhere geographically would still be helpful—I’m willing to travel!",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "PREDICT Prostate tool?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yl2cf8/predict_prostate_tool/",
+      "score": 3,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Hi, my 62 year old husband recently had a blood test which showed a PSA reading of just over 7.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Husband has MRI tomorrow - any advice?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ym7jqp/husband_has_mri_tomorrow_any_advice/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My husband is very stressed out about the MRI tomorrow.",
+      "theme": "worklife",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Husband has MRI tomorrow - any advice?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ym7jqp/husband_has_mri_tomorrow_any_advice/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I have been having in an off pain around my bladder/prostate area for a while usually comes with having sex/masturbating or holding in my pee.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "30 year old male",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ylwee6/30_year_old_male/",
+      "score": 2,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I’m 76 and would appreciate input from men who have faced a similar decision regarding the duration of ADT, particularly those with low-volume metastatic prostate cancer or uncertainty about whether a solitary lesion was actually metastatic.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Considering finite or intermittent ADT after radiation. Looking for perspectives",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn70qc/considering_finite_or_intermittent_adt_after/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My radiation oncologist has acknowledged that the lesion may not have been metastatic.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Considering finite or intermittent ADT after radiation. Looking for perspectives",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn70qc/considering_finite_or_intermittent_adt_after/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My initial understanding from my medical oncologist was that metastatic prostate cancer meant long-term ADT.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Considering finite or intermittent ADT after radiation. Looking for perspectives",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn70qc/considering_finite_or_intermittent_adt_after/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "However, after reviewing my Artera results and the uncertainty surrounding the solitary bone lesion, my radiation oncologist has expressed support for a finite period of ADT.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Considering finite or intermittent ADT after radiation. Looking for perspectives",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn70qc/considering_finite_or_intermittent_adt_after/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "He believes we could eventually stop treatment, monitor PSA closely, and potentially remain off ADT indefinitely if PSA stabilizes.",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [
+        "adt"
+      ],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Considering finite or intermittent ADT after radiation. Looking for perspectives",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn70qc/considering_finite_or_intermittent_adt_after/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "He estimated my prostate volume as 35cc from a previous unrelated CT scan.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Cribriform?",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yn6k19/cribriform/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "PSMA Pet scan showed nothing outside of the prostate but I did have a flash on one of my ribs which worries me.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Mayo photon SBRT or University of Iowa for Elekta Linac SBRT",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymosnd/mayo_photon_sbrt_or_university_of_iowa_for_elekta/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Now after reading some of the serious side effects that can occur with radiation in general I thought it would be best to get a Decipher test and possibly the Prostox Ultra test to try to look into the future a bit further with that test relative to long term effects.",
+      "theme": "physical",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Mayo photon SBRT or University of Iowa for Elekta Linac SBRT",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymosnd/mayo_photon_sbrt_or_university_of_iowa_for_elekta/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "Then doing research the other day I see that a fairly local main hospital, the University of Iowa has an Elekta Unity radiation machine which has tighter margins of 2mm vs the I believe the Linac Trubeam at 3-5 mm that would be used at Mayo along with a spacer.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Mayo photon SBRT or University of Iowa for Elekta Linac SBRT",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymosnd/mayo_photon_sbrt_or_university_of_iowa_for_elekta/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I need to make a decision Currently having Mayo check into being able to push out that surgery date while I finalize a decision on radiation after test results.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Mayo photon SBRT or University of Iowa for Elekta Linac SBRT",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymosnd/mayo_photon_sbrt_or_university_of_iowa_for_elekta/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "(still holding for CPT codes from Mayo so I can check with my insurance company on coverage.) If the results from the Prostox test were really bad I might be willing to go back to surgery with Dr.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Mayo photon SBRT or University of Iowa for Elekta Linac SBRT",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1ymosnd/mayo_photon_sbrt_or_university_of_iowa_for_elekta/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "That one year point was Nov7, 2025, so I called yesterday and they made an appointment for me today, which I went to.",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Donating blood after prostate cancer treatment (San Diego Blood Bank)",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yml5it/donating_blood_after_prostate_cancer_treatment/",
+      "score": 1,
+      "author": "[deleted]"
+    },
+    {
+      "text": "I been diagnosed early stage on Oct 19th , gleason 3 +4(10 % 4pattern) No abnormalities on MRI report lesion has been confined the capsule .",
+      "theme": "uncertainty",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Js 640918",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjwp5j/js_640918/",
+      "score": 0,
+      "author": "[deleted]"
+    },
+    {
+      "text": "My doctor is open 3 options ; Active surveillance, surgery , and radio which is is best for me ?",
+      "theme": "system",
+      "dimension": "pain_point",
+      "drugs": [],
+      "source": "reddit",
+      "subreddit": "ProstateCancer",
+      "postTitle": "Js 640918",
+      "url": "https://reddit.com/r/ProstateCancer/comments/1yjwp5j/js_640918/",
+      "score": 0,
+      "author": "[deleted]"
+    }
+  ],
+  "themes": {
+    "physical": {
+      "label": "Physical symptoms & side effects",
+      "count": 34
+    },
+    "neuropathy": {
+      "label": "Peripheral neuropathy",
+      "count": 1
+    },
+    "cognitive": {
+      "label": "Chemo-brain / cognitive effects",
+      "count": 5
+    },
+    "logistical": {
+      "label": "Logistical barriers & access",
+      "count": 6
+    },
+    "emotional": {
+      "label": "Emotional & mental health",
+      "count": 2
+    },
+    "system": {
+      "label": "Healthcare system & care navigation",
+      "count": 39
+    },
+    "financial": {
+      "label": "Financial & insurance burden",
+      "count": 16
+    },
+    "worklife": {
+      "label": "Work, family & relationships",
+      "count": 7
+    },
+    "uncertainty": {
+      "label": "Diagnosis, prognosis & uncertainty",
+      "count": 17
+    }
+  }
+}
